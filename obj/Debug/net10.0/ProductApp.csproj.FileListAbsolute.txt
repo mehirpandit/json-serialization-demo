@@ -1,0 +1,17 @@
+/Users/mehir/MyJsonProject/ProductApp/bin/Debug/net10.0/ProductApp
+/Users/mehir/MyJsonProject/ProductApp/bin/Debug/net10.0/ProductApp.deps.json
+/Users/mehir/MyJsonProject/ProductApp/bin/Debug/net10.0/ProductApp.runtimeconfig.json
+/Users/mehir/MyJsonProject/ProductApp/bin/Debug/net10.0/ProductApp.dll
+/Users/mehir/MyJsonProject/ProductApp/bin/Debug/net10.0/ProductApp.pdb
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.AssemblyInfoInputs.cache
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.AssemblyInfo.cs
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.csproj.CoreCompileInputs.cache
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.dll
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/refint/ProductApp.dll
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.pdb
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.genruntimeconfig.cache
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ref/ProductApp.dll
+/Users/mehir/MyJsonProject/ProductApp/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.csproj.AssemblyReference.cache
+/Users/mehir/MyJsonProject/ProductApp/obj/Debug/net10.0/ProductApp.csproj.Up2Date
